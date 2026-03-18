@@ -1,0 +1,7 @@
+tunnel: <your-tunnel-id>
+credentials-file: /Users/<you>/.cloudflared/<your-tunnel-id>.json
+
+ingress:
+  - hostname: apple-events.yourdomain.com
+    service: http://localhost:8787
+  - service: http_status:404
